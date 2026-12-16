@@ -8,8 +8,8 @@ economy_id: "DE457186432-00001"
 repository: "paul-goblin/poily-zirkus-und-musik"
 description: >- # this means to ignore newlines until "baseurl:"
   Willkommen auf meiner Website! Ich bin Künstler*in der darstellenden Künste, gebe Shows, Workshops und persönlichen Unterricht, insbesondere in Jonglage und Klavier. Meine persönlich größte Leidenschaft ist das Jonglieren von Poi. Falls du mich buchen magst für eine Show, einen Kindergeburtstag, Jonglageunterricht oder eine Klaviervorstellung, kontaktiere mich über meine Email.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "./" # the subpath of your site, e.g. /blog
+url: "poily-kopolt.de" # the base hostname & protocol for your site, e.g. http://example.com
 locale: "de-DE"
 
 # Build settings
