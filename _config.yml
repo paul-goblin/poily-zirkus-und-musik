@@ -13,10 +13,11 @@ url: "" # the base hostname & protocol for your site, e.g. http://example.com
 locale: "de-DE"
 
 # Build settings
-theme: minimal-mistakes-jekyll
+remote_theme: mmistakes/minimal-mistakes
 minimal_mistakes_skin: "contrast" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise", "default"
 
 plugins:
+  - jekyll-remote-theme
   - jekyll-feed
   - jekyll-include-cache
 
